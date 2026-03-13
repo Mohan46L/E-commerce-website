@@ -1,0 +1,7 @@
+{
+  "name": "Davidpouli Store",
+  "description": "A premium, high-performance e-commerce experience featuring the latest in electronics, fashion, and home essentials.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
